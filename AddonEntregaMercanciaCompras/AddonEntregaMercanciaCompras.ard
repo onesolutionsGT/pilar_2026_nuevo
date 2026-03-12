@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AddOnRegData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" SlientInstallation="No" SlientUpgrade="No" Partnernmsp="OneSolutions" SchemaVersion="3.0" Type="" MultipleVersion="false" OnDemand="" OnPremise="" ExtName="Addon-EntregaMercaderia 3.0.0.9 2026" ExtVersion="3.0.0.9" Contdata="" Partner="OneSolutions" DBType="Both" ClientType="A">
+  <Validity>
+    <SBOCompatibility>
+      <Version From="" To="" />
+    </SBOCompatibility>
+  </Validity>
+  <Configuration>
+    <Repository>
+      <Properties />
+    </Repository>
+    <Deployment>
+      <Properties />
+    </Deployment>
+    <Assignment>
+      <Properties />
+    </Assignment>
+  </Configuration>
+  <Addons>
+    <Addon Name="Addon-EntregaMercaderia W-v1.0.7.5.13" Group="" ForceFlag="" Visible="" AutoAssign="" SelfUpgrd="">
+      <x86 AddonExe="" AddonSig="">
+        <Installation>
+          <Files />
+        </Installation>
+        <Uninstallation>
+          <Files />
+        </Uninstallation>
+      </x86>
+      <x64 AddonExe="C:\Proyectos\Implementacion\PILAR\ADDONENTREGA\fuente\Addons_El_Pilar_2022\AddonEntregaMercanciaCompras\AddonEntregaMercanciaCompras\bin\x64\Debug\AddonEntregaMercanciaCompras.exe" AddonSig="BD893AECB4AFD2D4F3971C284870A25C" ExeDir="X64Client">
+        <Installation>
+          <Files>
+            <File FileName="AddonEntregaMercanciaCompras.b1s">
+              <Actions />
+            </File>
+            <File FileName="AddonEntregaMercanciaCompras.exe">
+              <Actions />
+            </File>
+            <File FileName="AddonEntregaMercanciaCompras.exe.config">
+              <Actions />
+            </File>
+            <File FileName="AddonEntregaMercanciaCompras.pdb">
+              <Actions />
+            </File>
+          </Files>
+        </Installation>
+        <Uninstallation>
+          <Files>
+            <File FileName="AddonEntregaMercanciaCompras.b1s">
+              <Actions />
+            </File>
+            <File FileName="AddonEntregaMercanciaCompras.exe">
+              <Actions />
+            </File>
+            <File FileName="AddonEntregaMercanciaCompras.exe.config">
+              <Actions />
+            </File>
+            <File FileName="AddonEntregaMercanciaCompras.pdb">
+              <Actions />
+            </File>
+          </Files>
+        </Uninstallation>
+      </x64>
+    </Addon>
+  </Addons>
+  <XApps>
+    <XApp Name="" Path="" FileName="" />
+  </XApps>
+  <UDQs>
+    <UDQ udqname="">
+      <Hana FileName="" />
+    </UDQ>
+  </UDQs>
+</AddOnRegData>

@@ -1,0 +1,12 @@
+C:\Users\onesolutions\source\repos\AddonEntregaMercanciaCompras\AddonEntregaMercanciaCompras\obj\Debug\AddonEntregaMercanciaCompras.csprojAssemblyReference.cache
+C:\Users\onesolutions\source\repos\AddonEntregaMercanciaCompras\AddonEntregaMercanciaCompras\obj\Debug\Interop.SAPbobsCOM.dll
+C:\Users\onesolutions\source\repos\AddonEntregaMercanciaCompras\AddonEntregaMercanciaCompras\obj\Debug\AddonEntregaMercanciaCompras.csproj.ResolveComReference.cache
+C:\Users\onesolutions\source\repos\AddonEntregaMercanciaCompras\AddonEntregaMercanciaCompras\obj\Debug\AddonEntregaMercanciaCompras.Properties.Resources.resources
+C:\Users\onesolutions\source\repos\AddonEntregaMercanciaCompras\AddonEntregaMercanciaCompras\obj\Debug\AddonEntregaMercanciaCompras.csproj.GenerateResource.cache
+C:\Users\onesolutions\source\repos\AddonEntregaMercanciaCompras\AddonEntregaMercanciaCompras\obj\Debug\AddonEntregaMercanciaCompras.csproj.CoreCompileInputs.cache
+C:\Users\onesolutions\source\repos\AddonEntregaMercanciaCompras\AddonEntregaMercanciaCompras\obj\Debug\Interop.SAPbouiCOM.dll
+C:\Users\onesolutions\source\repos\AddonEntregaMercanciaCompras\AddonEntregaMercanciaCompras\bin\Debug\AddonEntregaMercanciaCompras.exe.config
+C:\Users\onesolutions\source\repos\AddonEntregaMercanciaCompras\AddonEntregaMercanciaCompras\bin\Debug\AddonEntregaMercanciaCompras.exe
+C:\Users\onesolutions\source\repos\AddonEntregaMercanciaCompras\AddonEntregaMercanciaCompras\bin\Debug\AddonEntregaMercanciaCompras.pdb
+C:\Users\onesolutions\source\repos\AddonEntregaMercanciaCompras\AddonEntregaMercanciaCompras\obj\Debug\AddonEntregaMercanciaCompras.exe
+C:\Users\onesolutions\source\repos\AddonEntregaMercanciaCompras\AddonEntregaMercanciaCompras\obj\Debug\AddonEntregaMercanciaCompras.pdb
